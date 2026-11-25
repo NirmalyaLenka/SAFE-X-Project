@@ -123,3 +123,9 @@ If the model file, camera, or dependencies are unavailable, the dashboard will n
 - **Documentation review:** 11 November 2026.
 - **Scope:** README formatting, repository map, and model setup instructions were revised.
 - **Validation status:** No end-to-end test or hardware run was performed as part of this documentation change. Compile/run checks and model validation remain necessary.
+
+## Contact
+
+Maintained up to 25 November 2026.
+
+If you encounter any problems, please contact [carmodbhai@gmail.com](mailto:carmodbhai@gmail.com).
