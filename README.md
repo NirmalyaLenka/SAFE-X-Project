@@ -101,6 +101,9 @@ If the model file, camera, or dependencies are unavailable, the dashboard will n
 └── README.md
 ```
 
+
+> **Tracked runtime database:** `data/safe_x_audit.db` is already committed and the dashboard uses this path for SQLite audit state, so running the app can modify a tracked file in your checkout. Back it up before clearing or replacing it. Use synthetic worker records and do not commit real worker identities, card UIDs, or production audit records.
+
 ## Skills demonstrated
 
 - Python application structure and dependency management
