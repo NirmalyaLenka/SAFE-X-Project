@@ -6,7 +6,7 @@ from datetime import datetime
 ROOT = Path(__file__).resolve().parent.parent
 with open(ROOT / "data" / "workers.json", encoding="utf-8-sig") as f:
     workers = json.load(f)["workers"]
-
+    
 HOST, PORT = "0.0.0.0", 8765
 server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
