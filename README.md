@@ -51,7 +51,7 @@ The repository's root `yolo11n.pt` is a generic pretrained model; it is **not a 
 
    ```bash
    python -m venv .venv
-   # Windows: .venv\\Scripts\\activate
+   # Windows: .venv\Scripts\activate
    # macOS/Linux: source .venv/bin/activate
    python -m pip install --upgrade pip
    python -m pip install -r requirements.txt
@@ -85,17 +85,17 @@ If the model file, camera, or dependencies are unavailable, the dashboard will n
 ├── models/
 │   └── README.md                    # Instructions for supplying trained weights
 ├── src/
-│   ├── ppe_compliance.py             # Standalone camera/PPE evaluation prototype
-│   ├── ppe_compliance_backup.py      # Backup/earlier variant
-│   ├── rfid_receiver.py              # Standalone TCP RFID receiver
+│   ├── ppe_compliance.py            # Standalone camera/PPE evaluation prototype
+│   ├── ppe_compliance_backup.py     # Backup/earlier variant
+│   ├── rfid_receiver.py             # Standalone TCP RFID receiver
 │   ├── safe_x_detection_test.py      # Detection test utility
-│   └── safe_x_integrated.py          # Earlier integrated RFID/camera prototype
-├── validation_results/               # Saved validation images
-├── clean_ppe_dataset.py               # Dataset cleanup helper
-├── evaluate_safe_x.py                 # Model evaluation helper
-├── safe_x_dashboard.py                # Current Streamlit dashboard
-├── test_two_cameras.py                # Camera test utility
-├── validate_safe_x.py                 # Interactive local-camera validation
+│   └── safe_x_integrated.py         # Earlier integrated RFID/camera prototype
+├── validation_results/              # Saved validation images
+├── clean_ppe_dataset.py              # Dataset cleanup helper
+├── evaluate_safe_x.py                # Model evaluation helper
+├── safe_x_dashboard.py               # Current Streamlit dashboard
+├── test_two_cameras.py               # Camera test utility
+├── validate_safe_x.py                # Interactive local-camera validation
 ├── requirements.txt
 ├── SAFE_X_System_Pipeline.png
 └── README.md
