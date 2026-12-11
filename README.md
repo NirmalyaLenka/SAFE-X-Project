@@ -51,7 +51,7 @@ The repository's root `yolo11n.pt` is a generic pretrained model; it is **not a 
 
    ```bash
    python -m venv .venv
-   # Windows: .venv\Scripts\activate
+   # Windows: .venv\\Scripts\\activate
    # macOS/Linux: source .venv/bin/activate
    python -m pip install --upgrade pip
    python -m pip install -r requirements.txt
@@ -85,22 +85,21 @@ If the model file, camera, or dependencies are unavailable, the dashboard will n
 ├── models/
 │   └── README.md                    # Instructions for supplying trained weights
 ├── src/
-│   ├── ppe_compliance.py            # Standalone camera/PPE evaluation prototype
-│   ├── ppe_compliance_backup.py     # Backup/earlier variant
-│   ├── rfid_receiver.py             # Standalone TCP RFID receiver
-│   ├── safe_x_detection_test.py     # Detection test utility
-│   └── safe_x_integrated.py         # Earlier integrated RFID/camera prototype
-├── validation_results/              # Saved validation images
-├── clean_ppe_dataset.py              # Dataset cleanup helper
-├── evaluate_safe_x.py                # Model evaluation helper
-├── safe_x_dashboard.py               # Current Streamlit dashboard
-├── test_two_cameras.py               # Camera test utility
-├── validate_safe_x.py                # Interactive local-camera validation
+│   ├── ppe_compliance.py             # Standalone camera/PPE evaluation prototype
+│   ├── ppe_compliance_backup.py      # Backup/earlier variant
+│   ├── rfid_receiver.py              # Standalone TCP RFID receiver
+│   ├── safe_x_detection_test.py      # Detection test utility
+│   └── safe_x_integrated.py          # Earlier integrated RFID/camera prototype
+├── validation_results/               # Saved validation images
+├── clean_ppe_dataset.py               # Dataset cleanup helper
+├── evaluate_safe_x.py                 # Model evaluation helper
+├── safe_x_dashboard.py                # Current Streamlit dashboard
+├── test_two_cameras.py                # Camera test utility
+├── validate_safe_x.py                 # Interactive local-camera validation
 ├── requirements.txt
 ├── SAFE_X_System_Pipeline.png
 └── README.md
 ```
-
 
 > **Tracked runtime database:** `data/safe_x_audit.db` is already committed and the dashboard uses this path for SQLite audit state, so running the app can modify a tracked file in your checkout. Back it up before clearing or replacing it. Use synthetic worker records and do not commit real worker identities, card UIDs, or production audit records.
 
@@ -123,12 +122,13 @@ If the model file, camera, or dependencies are unavailable, the dashboard will n
 
 ## Maintenance & validation
 
-- **Documentation review:** 11 November 2026.
-- **Scope:** README formatting, repository map, and model setup instructions were revised.
-- **Validation status:** No end-to-end test or hardware run was performed as part of this documentation change. Compile/run checks and model validation remain necessary.
+- **Audit date:** 11 December 2026.
+- **Reviewed commits:** [`0fb7c1a`](https://github.com/NirmalyaLenka/SAFE-X-Project/commit/0fb7c1af1829586359b62013e055f631e982d311) changed whitespace only in `src/rfid_receiver.py`; [`0f5c326`](https://github.com/NirmalyaLenka/SAFE-X-Project/commit/0f5c3267cdab782c30b3a93086aa2ff65574a511) has a commit message naming `clean_ppe_dataset.py`, but GitHub's commit API reports zero changed files and zero additions/deletions. The latter discrepancy should be checked before relying on that commit as evidence of a code change.
+- **CI/status:** no commit statuses or push-triggered workflow runs were returned for these commits.
+- **Validation status:** no Python tests, end-to-end test, model evaluation, or hardware run was performed during this audit. Runtime behavior and model accuracy remain unverified.
 
 ## Contact
 
-Maintained up to 28 November 2026.
+Maintained up to 11 December 2026.
 
 If you encounter any problems, please contact [carmodbhai@gmail.com](mailto:carmodbhai@gmail.com).
