@@ -122,13 +122,13 @@ If the model file, camera, or dependencies are unavailable, the dashboard will n
 
 ## Maintenance & validation
 
-- **Audit date:** 11 December 2026.
-- **Reviewed commits:** [`0fb7c1a`](https://github.com/NirmalyaLenka/SAFE-X-Project/commit/0fb7c1af1829586359b62013e055f631e982d311) changed whitespace only in `src/rfid_receiver.py`; [`0f5c326`](https://github.com/NirmalyaLenka/SAFE-X-Project/commit/0f5c3267cdab782c30b3a93086aa2ff65574a511) has a commit message naming `clean_ppe_dataset.py`, but GitHub's commit API reports zero changed files and zero additions/deletions. The latter discrepancy should be checked before relying on that commit as evidence of a code change.
-- **CI/status:** no commit statuses or push-triggered workflow runs were returned for these commits.
+- **Audit date:** 15 December 2026.
+- **Reviewed commits:** [`1a43948`](https://github.com/NirmalyaLenka/SAFE-X-Project/commit/1a4394883693ae8dbe06ad25bcbc6bc74a30e59e) is titled `Update evaluate_safe_x.py`, authored by `NirmalyaLenka` and committed by `web-flow` on 13 December 2026, but GitHub's commit API returned no changed-file list or diff. The change to `evaluate_safe_x.py` therefore remains unverified. Earlier, [`0fb7c1a`](https://github.com/NirmalyaLenka/SAFE-X-Project/commit/0fb7c1af1829586359b62013e055f631e982d311) changed whitespace only in `src/rfid_receiver.py`; [`0f5c326`](https://github.com/NirmalyaLenka/SAFE-X-Project/commit/0f5c3267cdab782c30b3a93086aa2ff65574a511) has a message naming `clean_ppe_dataset.py`, but the API reports zero changed files and zero additions/deletions.
+- **CI/status:** no combined statuses or push-triggered workflow runs were returned for `1a4394883693ae8dbe06ad25bcbc6bc74a30e59e`; this is missing evidence, not proof that CI is absent.
 - **Validation status:** no Python tests, end-to-end test, model evaluation, or hardware run was performed during this audit. Runtime behavior and model accuracy remain unverified.
 
 ## Contact
 
-Maintained up to 11 December 2026.
+Maintained up to 15 December 2026.
 
 If you encounter any problems, please contact [carmodbhai@gmail.com](mailto:carmodbhai@gmail.com).
